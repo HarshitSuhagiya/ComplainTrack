@@ -1,0 +1,12 @@
+Customer name: Asha Mehta
+Email: asha.mehta@example.test
+Phone: +91 98765 43210
+Product: Home internet service
+
+I am writing because my internet connection has disconnected several times each evening
+since 12 November. I contacted support on 14 November. The support representative restarted
+the router with me, but the connection dropped again the next evening. No replacement or
+refund has been offered. Please investigate the repeated outage. I have not attached any
+supporting files to this complaint.
+
+Case note: The issue remains open. The support team has not confirmed a permanent fix.

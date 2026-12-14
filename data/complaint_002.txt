@@ -1,0 +1,11 @@
+Customer name: Harshit Suhagiya
+Email: harshit.harshit@example.test
+Phone: +91 98765 43210
+Product: Home TV Service
+
+I am writing because my TV is not working since 20 November. I contacted support on 21 November. The support representative restarted
+the TV with me, but again next evening it is not working. No replacement or
+refund has been offered. Please investigate the repeated outage. I have not attached any
+supporting files to this complaint.
+
+Case note: The issue remains open. The support team has not confirmed a permanent fix.
