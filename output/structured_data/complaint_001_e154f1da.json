@@ -1,0 +1,18 @@
+{
+  "customer_name": "Asha Mehta",
+  "email": "asha.mehta@example.test",
+  "phone_number": "+91 98765 43210",
+  "product_or_service": "Home internet service",
+  "complain_category": "technical_support",
+  "issue_description": "Home internet service disconnects several times each evening since 12 November and support restart did not resolve it.",
+  "resolution_provided": null,
+  "is_complain": true,
+  "escalation_required": null,
+  "supporting_document_available": false,
+  "overall_case_status": "open",
+  "evidence_notes": [
+    "Internet connection disconnects several times each evening since 12 November",
+    "Support representative restarted the router on 14 November, but the connection dropped again the next evening",
+    "No replacement or refund has been offered"
+  ]
+}

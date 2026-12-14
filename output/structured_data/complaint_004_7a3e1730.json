@@ -1,0 +1,16 @@
+{
+  "customer_name": "Jordan Lee",
+  "email": "jordan.lee@example.test",
+  "phone_number": "+1 202-555-0147",
+  "product_or_service": "Northstar electric kettle, model NK-2",
+  "complain_category": "product_quality",
+  "issue_description": "The lid hinge on the Northstar electric kettle (model NK-2) cracked during normal use on 8 March, and the lid no longer stays securely open.",
+  "resolution_provided": null,
+  "is_complain": true,
+  "escalation_required": null,
+  "supporting_document_available": true,
+  "overall_case_status": "open",
+  "evidence_notes": [
+    "Lid hinge on electric kettle cracked during normal use; case remains open awaiting resolution options."
+  ]
+}
