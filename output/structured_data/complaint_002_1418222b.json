@@ -4,16 +4,13 @@
   "phone_number": "+1 202-555-0163",
   "product_or_service": "Home TV Service",
   "complain_category": "technical_support",
-  "issue_description": "The TV service has been unavailable since 20 November and stopped working again the evening after support restarted it.",
+  "issue_description": "Home TV Service stopped working on 20 November, and despite a restart by support on 21 November, it failed again the next evening and remains broken.",
   "resolution_provided": null,
   "is_complain": true,
   "escalation_required": null,
   "supporting_document_available": false,
   "overall_case_status": "open",
   "evidence_notes": [
-    "The TV service has not worked since 20 November.",
-    "Support restarted the TV, but the issue returned the next evening.",
-    "No replacement or refund was offered.",
-    "No supporting files were attached."
+    "TV not working since 20 Nov; support restarted on 21 Nov but failed next evening; no replacement or refund offered; no supporting files attached; case remains open."
   ]
 }

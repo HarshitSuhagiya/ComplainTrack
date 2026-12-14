@@ -4,16 +4,15 @@
   "phone_number": "+1 202-555-0142",
   "product_or_service": "Home internet service",
   "complain_category": "technical_support",
-  "issue_description": "The internet connection disconnects repeatedly in the evening and dropped again the evening after support restarted the router.",
-  "resolution_provided": null,
+  "issue_description": "Internet connection disconnects several times each evening since 12 November.",
+  "resolution_provided": "Router was restarted with a support representative on 14 November, but this did not permanently fix the issue.",
   "is_complain": true,
   "escalation_required": null,
   "supporting_document_available": false,
   "overall_case_status": "open",
   "evidence_notes": [
-    "Repeated evening disconnections since 12 November.",
-    "Support restarted the router on 14 November, but the connection dropped again the next evening.",
-    "No replacement or refund was offered.",
-    "No supporting files were attached."
+    "Customer reports repeated evening internet disconnections since 12 November.",
+    "Previous support contact on 14 November involved restarting the router, but the problem persisted.",
+    "No replacement or refund offered."
   ]
 }

@@ -1,16 +1,16 @@
 # Internal Case Summary
 
 ## Case overview
-Avery Example reports recurring evening disconnections on the home internet service.
+Avery Example reported repeated evening internet disconnections for their home internet service starting 12 November.
 
 ## Key issue
-The connection dropped again the evening after support restarted the router.
+Persistent evening internet disconnections that were not resolved by an initial router restart.
 
 ## Action taken
-The customer contacted support on 14 November, and a representative helped restart the router.
+Restarted the router with a support representative on 14 November.
 
 ## Current status
-Open; the support team has not confirmed a permanent fix.
+Open, with no permanent fix confirmed and no replacement or refund offered.
 
 ## Recommended next action
-Investigate the recurring evening disconnections and determine available resolution options.
+Investigate the repeated outages to identify and implement a permanent fix.
