@@ -3,14 +3,14 @@
   "email": "taylor.example@example.test",
   "phone_number": "+1 202-555-0163",
   "product_or_service": "Home TV Service",
-  "complain_category": "technical_support",
-  "issue_description": "Home TV Service stopped working on 20 November, and despite a restart by support on 21 November, it failed again the next evening and remains broken.",
+  "complaint_category": "technical_support",
+  "issue_description": "TV is not working since 20 November and failed again the evening after support tried restarting it on 21 November.",
   "resolution_provided": null,
-  "is_complain": true,
+  "is_complaint": true,
   "escalation_required": null,
   "supporting_document_available": false,
   "overall_case_status": "open",
   "evidence_notes": [
-    "TV not working since 20 Nov; support restarted on 21 Nov but failed next evening; no replacement or refund offered; no supporting files attached; case remains open."
+    "TV is not working since 20 November, support tried restarting on 21 November but it failed again the next evening, no replacement or refund offered, issue remains open"
   ]
 }

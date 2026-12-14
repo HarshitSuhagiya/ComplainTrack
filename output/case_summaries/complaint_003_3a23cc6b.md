@@ -1,16 +1,16 @@
 # Internal Case Summary
 
 ## Case overview
-Jordan Lee reported a cracked lid hinge on a Northstar electric kettle (model NK-2) that occurred during normal use. The customer submitted supporting documentation (photo and receipt) and is seeking available options for repair or replacement while the case remains open.
+Jordan Lee submitted a complaint regarding a cracked lid hinge on a Northstar electric kettle, model NK-2 (order reference CT-10482). Supporting materials including a photo and purchase receipt were provided by the customer and received by support.
 
 ## Key issue
-The lid hinge on the Northstar electric kettle (model NK-2) cracked during normal use, causing the lid to no longer stay securely open.
+Product quality complaint regarding a cracked lid hinge on the Northstar electric kettle (model NK-2) during normal use, with the customer requesting available options and resolution.
 
 ## Action taken
-Jordan Lee submitted a complaint regarding the Northstar electric kettle (model NK-2) on 12 March 2026, stating that the lid hinge cracked during normal use on 8 March. The customer contacted support on 9 March, submitted a photo of the cracked lid hinge and a purchase receipt, and support confirmed receipt of the attachments.
+Customer Jordan Lee contacted support regarding a cracked lid hinge on the Northstar electric kettle (model NK-2) that occurred during normal use on 8 March 2026. The customer emailed a photo of the cracked hinge and purchase receipt after support requested them on 9 March 2026. Support confirmed receipt of the attachments and stated the case would be reviewed.
 
 ## Current status
-The case remains open with no repair, replacement, or resolution date provided yet.
+The overall case status is open. No repair, replacement, or resolution date has been provided to the customer yet.
 
 ## Recommended next action
-Review the submitted photo and purchase receipt, and communicate available options (such as repair or replacement) to the customer.
+Review the case and supporting documentation (photo of cracked hinge and purchase receipt) to determine and communicate available resolution options (such as repair or replacement) to the customer.

@@ -83,7 +83,7 @@ The editable install provides the `complain-track` command. You can also run the
 
 ## Configuration
 
-Copy `.env.example` to `.env` and replace the placeholder value with the API key for the provider you intend to use. Set only the selected provider's key. `.env` is ignored by Git; keep real credentials out of source control.
+Copy `.env.example` to `.env` and set the API key for the provider you intend to use. Set only the selected provider's key. `.env` is ignored by Git; keep real credentials out of source control.
 
 The default provider and model parameters are in `config.json`. It currently selects Gemini. Change its top-level `provider` to `openai` to use the OpenAI defaults. The selected provider must have a corresponding object in the JSON file.
 
@@ -183,4 +183,4 @@ Run the test suite with:
 pytest
 ```
 
-The repository does not currently include test files. Add tests under `tests/` as the project grows; until then, pytest may report that it collected no tests.
+The current suite has five tests covering input discovery, text truncation, safe output naming, CSV reporting, and partial document processing. Run it with the `pytest` command above.

@@ -7,8 +7,8 @@ import hashlib
 import json
 import logging
 import re
+from collections.abc import Iterable
 from pathlib import Path
-from typing import Iterable
 
 from pydantic import BaseModel
 
@@ -49,15 +49,20 @@ def write_email(path: Path, subject: str, body: str) -> None:
 def write_summary(path: Path, summary: BaseModel) -> None:
     """Write each internal summary field under a consistent Markdown heading."""
     data = summary.model_dump()
-    content = "# Internal Case Summary\n\n" + "\n\n".join(
-        f"## {label}\n{data[key]}" for key, label in [
-            ("case_overview", "Case overview"),
-            ("key_issue", "Key issue"),
-            ("action_taken", "Action taken"),
-            ("current_status", "Current status"),
-            ("recommended_next_action", "Recommended next action"),
-        ]
-    ) + "\n"
+    content = (
+        "# Internal Case Summary\n\n"
+        + "\n\n".join(
+            f"## {label}\n{data[key]}"
+            for key, label in [
+                ("case_overview", "Case overview"),
+                ("key_issue", "Key issue"),
+                ("action_taken", "Action taken"),
+                ("current_status", "Current status"),
+                ("recommended_next_action", "Recommended next action"),
+            ]
+        )
+        + "\n"
+    )
     _atomic_write(path, content)
 
 

@@ -33,16 +33,17 @@ def create_chat_model(settings: Settings) -> BaseChatModel:
     raise ValueError(f"Unsupported provider: {settings.provider}")
 
 
-class ComplainTasks:
+class ComplaintTasks:
     """DISTINCT LLM TASKS BUILT FROM LANGCHAIN PROMPT TEMPLATES AND PYDANTIC SCHEMAS."""
+
     def __init__(self, model: BaseChatModel) -> None:
         """BIND EACH INDEPENDENT TASK PROMPT TO ITS CORRESPONDING PYDANTIC OUTPUT SCHEMA."""
-        
+
         # LANGCHAIN VALIDATES/PARSES EACH STRUCTURED RESPONSE INTO ITS REQUESTED MODEL TYPE.
         self._extract = EXTRACTION_PROMPT | model.with_structured_output(CaseExtraction)
         self._email = EMAIL_PROMPT | model.with_structured_output(CustomerEmail)
         self._summary = SUMMARY_PROMPT | model.with_structured_output(CaseSummary)
-    
+
     def extract(self, source_file: str, document_text: str) -> CaseExtraction:
         """RUN THE FIRST WORKFLOW STAGE AND RETURN VALIDATED CASE FACTS."""
         return self._extract.invoke({"source_file": source_file, "document_text": document_text})

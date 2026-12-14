@@ -1,12 +1,14 @@
-# Update Regarding Your Northstar Electric Kettle (Model NK-2) Case
+# Update on your Northstar electric kettle (model NK-2) case
 
 Dear Jordan Lee,
 
-We are writing regarding your Northstar electric kettle (model NK-2). You reported that the lid hinge cracked during normal use on 8 March, and the lid no longer stays securely open. 
+Thank you for contacting us regarding your Northstar electric kettle (model NK-2). 
 
-Please note that our documentation does not confirm a final resolution or status for your open case at this time. We are currently reviewing your inquiry and will follow up with you regarding available options. 
+We understand you reported that the lid hinge cracked during normal use on 8 March 2026, and the lid no longer stays securely open. 
 
-Thank you for your patience.
+Please note that our records indicate your case is currently open, and a repair, replacement, or resolution date has not yet been provided. 
+
+We will follow up with you as more information becomes available.
 
 Sincerely,
 Customer Support

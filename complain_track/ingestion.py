@@ -21,6 +21,7 @@ class DocumentText:
     text: str
     truncated: bool = False
 
+
 def extract_text(path: Path, max_chars: int) -> DocumentText:
     """EXTRACT TEXT FROM ONE SUPPORTED FILE, NORMALIZE IT, AND APPLY THE CONFIGURED CAP."""
     suffix = path.suffix.lower()
@@ -51,7 +52,7 @@ def extract_text(path: Path, max_chars: int) -> DocumentText:
     normalized = "\n".join(line.strip() for line in text.replace("\x00", "").splitlines()).strip()
     if not normalized:
         raise ValueError("No readable text found. Scanned or image-only PDFs are not supported.")
-    
+
     # LIMIT PROMPT SIZE FOR PREDICTABLE COST/CONTEXT USAGE AND MAKE TRUNCATION OBSERVABLE.
     truncated = len(normalized) > max_chars
     if truncated:
@@ -62,17 +63,21 @@ def extract_text(path: Path, max_chars: int) -> DocumentText:
 
 def discover_documents(input_dir: Path) -> list[Path]:
     """RETURN SUPPORTED FILES DIRECTLY INSIDE THE INPUT FOLDER IN STABLE NAME ORDER."""
-    
+
     # VALIDATE THE FOLDER BEFORE ENUMERATION SO PATH MISTAKES BECOME CLEAR STARTUP ERRORS.
     if not input_dir.exists():
         raise FileNotFoundError(f"Input directory does not exist: {input_dir}")
-    
+
     if not input_dir.is_dir():
         raise NotADirectoryError(f"Input path is not a directory: {input_dir}")
-    
+
     # KEEP DISCOVERY LIMITED TO SUPPORTED FORMATS AND SORT FOR REPEATABLE BATCH RUNS.
     paths = sorted(
-        (path for path in input_dir.iterdir() if path.is_file() and path.suffix.lower() in SUPPORTED_EXTENSIONS),
+        (
+            path
+            for path in input_dir.iterdir()
+            if path.is_file() and path.suffix.lower() in SUPPORTED_EXTENSIONS
+        ),
         key=lambda path: path.name.casefold(),
     )
     # LOG IGNORED FILES SO USERS CAN TELL WHY A FILE WAS NOT INCLUDED IN THE BATCH.
@@ -80,4 +85,3 @@ def discover_documents(input_dir: Path) -> list[Path]:
         if path.is_file() and path.suffix.lower() not in SUPPORTED_EXTENSIONS:
             logger.info("Skipping unsupported file: %s", path.name)
     return paths
-

@@ -3,16 +3,18 @@
   "email": "avery.example@example.test",
   "phone_number": "+1 202-555-0142",
   "product_or_service": "Home internet service",
-  "complain_category": "technical_support",
-  "issue_description": "Internet connection disconnects several times each evening since 12 November.",
-  "resolution_provided": "Router was restarted with a support representative on 14 November, but this did not permanently fix the issue.",
-  "is_complain": true,
+  "complaint_category": "technical_support",
+  "issue_description": "Internet connection drops several times each evening since 12 November, persisting after a router restart on 14 November.",
+  "resolution_provided": "None offered (support representative restarted the router with the customer, but the issue persists)",
+  "is_complaint": true,
   "escalation_required": null,
   "supporting_document_available": false,
   "overall_case_status": "open",
   "evidence_notes": [
-    "Customer reports repeated evening internet disconnections since 12 November.",
-    "Previous support contact on 14 November involved restarting the router, but the problem persisted.",
-    "No replacement or refund offered."
+    "Internet connection disconnects several times each evening since 12 November",
+    "Contacted support on 14 November",
+    "Router restarted but connection dropped again",
+    "No replacement or refund offered",
+    "Case note states issue remains open"
   ]
 }

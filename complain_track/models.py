@@ -8,7 +8,7 @@ from typing import Literal
 from pydantic import BaseModel, ConfigDict, Field
 
 
-class ComplainCategory(StrEnum):
+class ComplaintCategory(StrEnum):
     """Allowed category labels used to normalize model extraction results."""
 
     BILLING = "billing"
@@ -36,14 +36,20 @@ class CaseExtraction(BaseModel):
 
     model_config = ConfigDict(extra="forbid")
 
-    customer_name: str | None = Field(description="Name explicitly stated in the document, else null.")
+    customer_name: str | None = Field(
+        description="Name explicitly stated in the document, else null."
+    )
     email: str | None = Field(description="Email explicitly stated in the document, else null.")
-    phone_number: str | None = Field(description="Phone explicitly stated in the document, else null.")
+    phone_number: str | None = Field(
+        description="Phone explicitly stated in the document, else null."
+    )
     product_or_service: str | None = Field(description="Product or service involved, else null.")
-    complain_category: ComplainCategory
-    issue_description: str = Field(min_length=1, description="Brief source-grounded issue description.")
+    complaint_category: ComplaintCategory
+    issue_description: str = Field(
+        min_length=1, description="Brief source-grounded issue description."
+    )
     resolution_provided: str | None = Field(description="Resolution already provided, else null.")
-    is_complain: bool = Field(description="Whether this document describes a customer complain.")
+    is_complaint: bool = Field(description="Whether this document describes a customer complaint.")
     escalation_required: bool | None = Field(
         description="True/false only when explicit evidence exists; otherwise null (unknown)."
     )
@@ -51,7 +57,9 @@ class CaseExtraction(BaseModel):
         description="True/false only when the source says so; otherwise null (unknown)."
     )
     overall_case_status: CaseStatus
-    evidence_notes: list[str] = Field(default_factory=list, description="Evidence or uncertainty notes.")
+    evidence_notes: list[str] = Field(
+        default_factory=list, description="Evidence or uncertainty notes."
+    )
 
 
 class CustomerEmail(BaseModel):
@@ -70,7 +78,9 @@ class CaseSummary(BaseModel):
 
     case_overview: str = Field(min_length=1)
     key_issue: str = Field(min_length=1)
-    action_taken: str = Field(description="Action present in the source; do not imply future action occurred.")
+    action_taken: str = Field(
+        description="Action present in the source; do not imply future action occurred."
+    )
     current_status: str = Field(min_length=1)
     recommended_next_action: str = Field(min_length=1)
 
@@ -84,8 +94,8 @@ class DocumentResult(BaseModel):
     customer_name: str | None = None
     email: str | None = None
     phone_number: str | None = None
-    complain_category: str | None = None
-    is_complain: bool | None = None
+    complaint_category: str | None = None
+    is_complaint: bool | None = None
     escalation_required: bool | None = None
     supporting_document_available: bool | None = None
     overall_case_status: str | None = None

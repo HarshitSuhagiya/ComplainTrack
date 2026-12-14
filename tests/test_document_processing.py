@@ -4,7 +4,7 @@ from pathlib import Path
 
 from complain_track.config import Paths, Settings
 from complain_track.docs_process import process_document
-from complain_track.models import CaseExtraction, CaseStatus, CaseSummary, ComplainCategory
+from complain_track.models import CaseExtraction, CaseStatus, CaseSummary, ComplaintCategory
 
 
 class TasksWithEmailFailure:
@@ -14,10 +14,10 @@ class TasksWithEmailFailure:
             email="sample@example.test",
             phone_number=None,
             product_or_service="Sample service",
-            complain_category=ComplainCategory.TECHNICAL_SUPPORT,
+            complaint_category=ComplaintCategory.TECHNICAL_SUPPORT,
             issue_description="The service stops working after a restart.",
             resolution_provided=None,
-            is_complain=True,
+            is_complaint=True,
             escalation_required=None,
             supporting_document_available=False,
             overall_case_status=CaseStatus.OPEN,
@@ -64,6 +64,7 @@ def test_process_document_keeps_successful_output_and_removes_stale_artifacts(
     assert result.processing_status == "partial"
     assert result.email_output is None
     assert result.summary_output is not None
+    assert "/structured_data/" in result.structured_output
     assert not stale_email.exists()
     error = json.loads((paths.errors_dir / f"{stem}.json").read_text(encoding="utf-8"))
     assert "customer_email" in error["error"]

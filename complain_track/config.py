@@ -9,6 +9,7 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
+
 @dataclass(frozen=True)
 class Settings:
     """IMMUTABLE RUNTIME OPTIONS SHARED BY THE PROVIDER CLIENT AND BATCH WORKFLOW."""
@@ -29,7 +30,7 @@ class Settings:
         project_root = Path(__file__).resolve().parent.parent
         load_dotenv(project_root / ".env")
 
-        # PROVIDER MODEL DEFAULTS ARE KEPT IN ONE JSON FILE SO THEY CAN BE CHANGED WITHOUT CODE EDITS.
+        # Provider model defaults stay in one JSON file for changes without code edits.
         try:
             config_path = Path(os.getenv("COMPLAIN_TRACK_CONFIG", project_root / "config.json"))
             with config_path.open(encoding="utf-8") as f:
@@ -39,8 +40,10 @@ class Settings:
 
         # CLI SELECTION WINS OVER ENVIRONMENT SELECTION, WHICH WINS OVER config.json'S DEFAULT.
         selected_provider = (
-            provider or os.getenv("LLM_PROVIDER") or config.get("provider", "gemini")
-        ).strip().lower()
+            (provider or os.getenv("LLM_PROVIDER") or config.get("provider", "gemini"))
+            .strip()
+            .lower()
+        )
 
         # CHECK PROVIDE MATCH
         if selected_provider not in {"openai", "gemini"}:
@@ -56,10 +59,10 @@ class Settings:
             "OPENAI_MODEL" if selected_provider == "openai" else "GEMINI_MODEL",
             provider_config.get("model", ""),
         )
-        #CHECK PROVIDFR CAN NOT BE NULL
+        # CHECK PROVIDFR CAN NOT BE NULL
         if not selected_model:
             raise ValueError(f"A model must be configured for {selected_provider} in config.json.")
-        
+
         # FAIL BEFORE CREATING A CLIENT IF ITS CREDENTIAL IS MISSING.
         key_name = "OPENAI_API_KEY" if selected_provider == "openai" else "GOOGLE_API_KEY"
         if not os.getenv(key_name):
@@ -67,20 +70,27 @@ class Settings:
 
         # PARSE NUMERIC CONFIGURATION TOGETHER TO PROVIDE A SINGLE ACTIONABLE ERROR MESSAGE.
         try:
-            temperature = float(os.getenv("LLM_TEMPERATURE", str(provider_config.get("temperature", 0))))
+            temperature = float(
+                os.getenv("LLM_TEMPERATURE", str(provider_config.get("temperature", 0)))
+            )
             max_output_tokens = int(
                 os.getenv(
                     "MAX_OUTPUT_TOKENS",
-                    str(provider_config.get("max_tokens", provider_config.get("max_output_tokens", 2048))),
+                    str(
+                        provider_config.get(
+                            "max_tokens", provider_config.get("max_output_tokens", 2048)
+                        )
+                    ),
                 )
             )
             max_chars = int(os.getenv("MAX_DOCUMENT_CHARS", "40000"))
             workers = int(os.getenv("MAX_WORKERS", "2"))
         except ValueError as exc:
             raise ValueError(
-                "LLM_TEMPERATURE, MAX_OUTPUT_TOKENS, MAX_DOCUMENT_CHARS, and MAX_WORKERS must be numeric."
+                "LLM_TEMPERATURE, MAX_OUTPUT_TOKENS, MAX_DOCUMENT_CHARS, and "
+                "MAX_WORKERS must be numeric."
             ) from exc
-        
+
         # CATCH INVALID RANGES BEFORE PASSING SETTINGS TO A PROVIDER OR THREAD POOL.
         if not 0 <= temperature <= 2:
             raise ValueError("LLM_TEMPERATURE must be between 0 and 2.")
@@ -99,7 +109,7 @@ class Settings:
             max_workers=workers,
             log_level=os.getenv("LOG_LEVEL", "INFO").upper(),
         )
-    
+
 
 @dataclass(frozen=True)
 class Paths:

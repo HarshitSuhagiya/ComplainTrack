@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "complain-track"
 version = "0.1.0"
-description = "Local batch workflow for AI-assisted customer complain tracking"
+description = "Local batch workflow for AI-assisted customer complaint tracking"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [

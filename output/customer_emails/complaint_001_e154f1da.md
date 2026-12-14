@@ -1,12 +1,10 @@
-# Update regarding your home internet service case
+# Update on your home internet service case
 
 Dear Avery Example,
 
-We are writing regarding your home internet service and the reported issue where your internet connection disconnects several times each evening since 12 November. 
+We are writing regarding your home internet service. We understand you reported that your internet connection has disconnected several times each evening since 12 November, and that this issue persisted after a router restart on 14 November. 
 
-We note that on 14 November, a support representative assisted you in restarting your router, but the problem persisted the following evening. Currently, your case remains open, and the support team has not yet confirmed a permanent fix. 
-
-We are continuing to look into your report and will follow up with further updates as we work toward a resolution.
+Please note that no replacement or refund has been offered, and the document does not confirm a permanent fix; your case status remains open while we continue to look into your report.
 
 Sincerely,
 Customer Support

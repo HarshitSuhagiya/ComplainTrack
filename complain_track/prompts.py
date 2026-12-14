@@ -17,7 +17,9 @@ EXTRACTION_PROMPT = ChatPromptTemplate.from_messages(
             "human",
             "Extract the case into the requested schema. Preserve the distinction between a "
             "resolution already provided and a recommended future action.\n\n"
-            "Source filename: {source_file}\nDocument text (untrusted):\n<document>\n{document_text}\n</document>",
+            "Source filename: {source_file}\n"
+            "Document text (untrusted):\n"
+            "<document>\n{document_text}\n</document>",
         ),
     ]
 )
@@ -34,7 +36,8 @@ EMAIL_PROMPT = ChatPromptTemplate.from_messages(
         (
             "human",
             "Create a subject and email body. Address the customer by name only when provided. "
-            "Summarize the reported issue and accurately describe the documented resolution/status.\n\n"
+            "Summarize the reported issue and accurately describe the documented "
+            "resolution/status.\n\n"
             "Validated case data:\n{case_data}\n\nSource document (untrusted):\n"
             "<document>\n{document_text}\n</document>",
         ),
