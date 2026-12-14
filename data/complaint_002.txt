@@ -1,6 +1,6 @@
-Customer name: Harshit Suhagiya
-Email: harshit.harshit@example.test
-Phone: +91 98765 43210
+Customer name: Taylor Example
+Email: taylor.example@example.test
+Phone: +1 202-555-0163
 Product: Home TV Service
 
 I am writing because my TV is not working since 20 November. I contacted support on 21 November. The support representative restarted

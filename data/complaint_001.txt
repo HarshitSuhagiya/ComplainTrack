@@ -1,6 +1,6 @@
-Customer name: Asha Mehta
-Email: asha.mehta@example.test
-Phone: +91 98765 43210
+Customer name: Avery Example
+Email: avery.example@example.test
+Phone: +1 202-555-0142
 Product: Home internet service
 
 I am writing because my internet connection has disconnected several times each evening

@@ -1,19 +1,19 @@
 {
-  "customer_name": "Harshit Suhagiya",
-  "email": "harshit.harshit@example.test",
-  "phone_number": "+91 98765 43210",
+  "customer_name": "Taylor Example",
+  "email": "taylor.example@example.test",
+  "phone_number": "+1 202-555-0163",
   "product_or_service": "Home TV Service",
   "complain_category": "technical_support",
-  "issue_description": "TV is not working since 20 November and stopped working again the next evening after a restart by support",
+  "issue_description": "The TV service has been unavailable since 20 November and stopped working again the evening after support restarted it.",
   "resolution_provided": null,
   "is_complain": true,
   "escalation_required": null,
   "supporting_document_available": false,
   "overall_case_status": "open",
   "evidence_notes": [
-    "TV is not working since 20 November",
-    "Support representative restarted the TV, but it stopped working again the next evening",
-    "No replacement or refund offered",
-    "No supporting files attached"
+    "The TV service has not worked since 20 November.",
+    "Support restarted the TV, but the issue returned the next evening.",
+    "No replacement or refund was offered.",
+    "No supporting files were attached."
   ]
 }

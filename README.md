@@ -13,6 +13,27 @@ For each supported input document, the application:
 
 Documents are processed concurrently according to `MAX_WORKERS`. Within each document, email and summary generation can run concurrently. Report rows remain in sorted input filename order.
 
+### Processing architecture
+
+```mermaid
+flowchart LR
+    A[TXT, PDF, DOCX files] --> B[Discover and extract text]
+    B --> C[LLM structured extraction]
+    C --> D[Validate with Pydantic]
+    D --> E[Structured JSON]
+    D --> F[Customer email draft]
+    D --> G[Internal case summary]
+    B --> F
+    B --> G
+    D --> H[Batch result row]
+    E --> H
+    F --> H
+    G --> H
+    H --> I[final_report.csv]
+```
+
+Extraction runs first. The email and summary tasks then run independently in parallel, each grounded in the original text and validated case facts. The batch workflow collects their outcomes into the report.
+
 ## Project structure
 
 ```text
@@ -31,6 +52,7 @@ ComplainTrack/
 │   └── workflow.py                 # Batch orchestration
 ├── data/                           # Input documents (TXT, PDF, DOCX)
 ├── output/                         # Generated artifacts; created/updated at runtime
+├── tests/                          # Unit tests for ingestion, outputs, and processing
 ├── config.json                     # Default provider and model settings
 ├── .env.example                    # Environment variable template
 ├── .gitignore                      # Excludes local secrets and generated files
